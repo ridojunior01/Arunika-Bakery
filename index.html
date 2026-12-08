@@ -1,36 +1,46 @@
 <!doctype html>
-<!--
-  ======================================================================
-  KATEGORI : PENGATURAN PROYEK
-  FILE     : index.html
-  ISI      : Kerangka HTML dasar: judul tab, deskripsi, gambar preview link (Open Graph), font.
-  UBAH DI SINI KALAU : mau ubah judul / preview link default
-  ======================================================================
--->
 <html lang="id">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/assets/images/arunika-logo-only.svg" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#502E2A" />
-    <title>Arunika Bakery – Toko Roti dan Pastry</title>
-    <meta name="description" content="Arunika Bakery, toko roti di Madiun. Pilih roti, pastry, dan roti bakar, lalu pesan langsung lewat WhatsApp." />
-    <!--OG_START-->
+    <title>OroCha | Camilan Waluh Renyah dari Madiun</title>
+    <meta name="description" content="OroCha: keripik, stik, dan eggroll berbahan waluh (labu kuning) tanpa tepung terigu. Renyah, lezat, dibuat di Madiun. Pesan online, bisa COD." />
+    <meta name="theme-color" content="#C8580C" />
+
+    <!-- Preview saat link dibagikan ke WhatsApp / Instagram / Facebook -->
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Arunika Bakery" />
-    <meta property="og:title" content="Arunika Bakery – Toko Roti dan Pastry" />
-    <meta property="og:description" content="Arunika Bakery, toko roti di Madiun. Pilih roti, pastry, dan roti bakar, lalu pesan langsung lewat WhatsApp." />
-    <meta property="og:image" content="/assets/images/og-image.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
+    <meta property="og:site_name" content="OroCha" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:title" content="OroCha | Camilan Waluh Renyah dari Madiun" />
+    <meta property="og:description" content="Keripik, stik, dan eggroll waluh tanpa tepung terigu. Sekali coba langsung jatuh cinta." />
+    <meta property="og:image" content="__SITE_URL__/294f7100-c667-4832-a007-c166d834eaaa.jpg" />
+    <meta property="og:url" content="__SITE_URL__/" />
     <meta name="twitter:card" content="summary_large_image" />
-    <!--OG_END-->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Store",
+        "name": "OroCha",
+        "description": "Camilan waluh (labu kuning) tanpa tepung terigu dari Madiun.",
+        "url": "__SITE_URL__/",
+        "telephone": "+6287819507411",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Jl. Ring Road Barat, Kelurahan Winongo, Kecamatan Manguharjo",
+          "addressLocality": "Kota Madiun",
+          "addressRegion": "Jawa Timur",
+          "addressCountry": "ID"
+        },
+        "sameAs": ["https://instagram.com/orocha.snack"]
+      }
+    </script>
   </head>
   <body>
+    <noscript>OroCha membutuhkan JavaScript untuk menampilkan halaman ini.</noscript>
     <div id="root"></div>
-    <noscript>Arunika Bakery membutuhkan JavaScript. Untuk memesan, hubungi kami lewat WhatsApp +62 852-7410-4012.</noscript>
     <script type="module" src="/src/index.tsx"></script>
   </body>
 </html>

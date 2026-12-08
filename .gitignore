@@ -23,14 +23,12 @@ dist-ssr
 *.sln
 *.sw?
 
-# Data pesanan dari API (jangan di-commit)
-server/data/orders.json
-server/data/orders.json.tmp
+# File environment dan kredensial
 .env
-server/data/stock.json
-server/data/settings.json
-server/data/uploads/
-server/data/backup/
+.env.local
+
+.vercel
+.env*
 
 .vercel
 .env*
